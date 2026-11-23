@@ -6,7 +6,7 @@
 #include <SDL2/SDL_image.h>
 #include "box2d/include/box2d/box2d.h"
 
-#define SCALE 30.0f
+#define SCALE 50.0f
 #define MAX_BODIES 4096
 
 #define WIDTH 800
@@ -38,8 +38,9 @@ void CreateGround(float X, float Y)
     FixtureDef.density = 0.0f;
 
     b2CreatePolygonShape(Body, &FixtureDef, &Shape);
-
-    Bodies[BodyCount++] = Body;
+    
+    Bodies[BodyCount] = Body;
+    BodyCount++;
 }
 
 /* Create a box */
@@ -192,19 +193,19 @@ int main(void)
 
             if (i == 0)
             {
-                /* Ground */
+                /* Draw the groudn */
                 Texture = GroundTexture;
 
                 Destination = (SDL_Rect){
                     (int)(Position.x * SCALE - 400),
                     (int)(Position.y * SCALE - 8),
-                    800,
-                    16
+                    WIDTH,
+                    32
                 };
             }
             else
             {
-                /* Box */
+                /* Draw a 32x32 box */
                 Texture = BoxTexture;
 
                 Destination = (SDL_Rect){
