@@ -130,6 +130,9 @@ int main(void)
     }
 
     /* Initialize physics */
+
+    b2SetLengthUnitsPerMeter(1.0f);
+    
     b2WorldDef WorldDef = b2DefaultWorldDef();
 
     WorldDef.gravity = (b2Vec2){
