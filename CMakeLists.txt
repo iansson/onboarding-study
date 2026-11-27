@@ -14,7 +14,10 @@ find_package(PkgConfig REQUIRED)
 pkg_check_modules(SDL2 REQUIRED IMPORTED_TARGET sdl2)
 pkg_check_modules(SDL2_IMAGE REQUIRED IMPORTED_TARGET SDL2_image)
 
-add_executable(main main.c)
+add_executable(main 
+    b2draw_sdl.c
+    main.c
+)
 
 target_link_libraries(main PRIVATE
     box2d
