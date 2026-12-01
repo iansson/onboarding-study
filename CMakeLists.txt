@@ -1,27 +1,19 @@
-cmake_minimum_required(VERSION 4.3)
-
-project(onboarding C)
+cmake_minimum_required(VERSION 3.15)
+project(onboarding LANGUAGES C CXX)
 
 set(CMAKE_C_STANDARD 17)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-set(BOX2D_BUILD_TESTBED OFF CACHE BOOL "" FORCE)
-set(BOX2D_BUILD_UNIT_TESTS OFF CACHE BOOL "" FORCE)
+find_package(SFML 2.5 REQUIRED COMPONENTS graphics window system)
 
-add_subdirectory(box2d)
-
-find_package(PkgConfig REQUIRED)
-
-pkg_check_modules(SDL2 REQUIRED IMPORTED_TARGET sdl2)
-pkg_check_modules(SDL2_IMAGE REQUIRED IMPORTED_TARGET SDL2_image)
-
-add_executable(main 
-    b2draw_sdl.c
-    main.c
+add_executable(main
+    main.cpp
 )
 
 target_link_libraries(main PRIVATE
     box2d
-    PkgConfig::SDL2
-    PkgConfig::SDL2_IMAGE
-    m
+    sfml-graphics
+    sfml-window
+    sfml-system
 )
