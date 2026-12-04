@@ -7,8 +7,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(SFML 2.5 REQUIRED COMPONENTS graphics window system)
 
+find_package(OpenGL REQUIRED)
+
 add_executable(main
     main.cpp
+    glext.h
+    b2GLDraw.cpp
+    b2GLDraw.h
 )
 
 target_link_libraries(main PRIVATE
@@ -16,4 +21,5 @@ target_link_libraries(main PRIVATE
     sfml-graphics
     sfml-window
     sfml-system
+    OpenGL::GL
 )

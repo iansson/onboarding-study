@@ -1,6 +1,7 @@
 
 #include <SFML/Graphics.hpp>
 #include <box2d/box2d.h>
+#include "b2GLDraw.h"
 
 float const SCALE = 30.f;
 float const SCREEN_WIDTH = 1920.f;
@@ -31,7 +32,7 @@ void createGround(b2World& world, float x, float y)
 // Spawns a box at x and y
 void createBox(b2World& world, int x, int y)
 {
-    float width = 64.f;
+    float width = 32.f;
     float height = 32.f;
 
     b2BodyDef bodyDef;
@@ -81,6 +82,16 @@ int main()
     // createGround(world, 400.f, 500.f);
 
     createGround(world, SCREEN_WIDTH / 2.f, SCREEN_HEIGHT - 200.f);
+
+    b2GLDraw fooDrawInstance;
+	world.SetDebugDraw(&fooDrawInstance);
+	uint32 flags = 0;
+	flags += b2Draw::e_shapeBit;
+	flags += b2Draw::e_jointBit;
+	flags += b2Draw::e_aabbBit;
+	flags += b2Draw::e_pairBit;
+	flags += b2Draw::e_centerOfMassBit;
+	fooDrawInstance.SetFlags(flags);
 
     // Main loop
     while (window.isOpen())
@@ -152,6 +163,8 @@ int main()
                 window.draw(groundSprite);
             }
         }
+
+        world.DebugDraw();
 
         window.display();
     }
