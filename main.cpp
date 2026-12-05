@@ -28,24 +28,21 @@ void drawBox(sf::RenderWindow &window, b2Body *body, sf::Texture &boxTexture)
     window.draw(sprite);
 }
 
-void drawGround(sf::RenderWindow& window, b2Body* body, sf::Texture& groundTexture)
+void drawGround(sf::RenderWindow &window, b2Body *body, sf::Texture &groundTexture)
 {
     sf::Sprite sprite;
     sprite.setTexture(groundTexture);
 
     sprite.setOrigin(
         SCREEN_WIDTH / 2.f,
-        8.f
-    );
+        8.f);
 
     sprite.setPosition(
         body->GetPosition().x * SCALE,
-        body->GetPosition().y * SCALE
-    );
+        body->GetPosition().y * SCALE);
 
     sprite.setRotation(
-        body->GetAngle() * 180.f / b2_pi
-    );
+        body->GetAngle() * 180.f / b2_pi);
 
     window.draw(sprite);
 }
@@ -92,6 +89,16 @@ int main()
 
         // Render
         window.clear(sf::Color::White);
+
+        for (b2Body *bodyIterator = world.GetBodyList(); bodyIterator != 0; bodyIterator = bodyIterator->GetNext())
+        {
+            if (bodyIterator->GetType() == b2_dynamicBody)
+            {
+            }
+            else
+            {
+            }
+        }
 
         window.display();
     }
