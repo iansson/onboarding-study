@@ -20,3 +20,17 @@ You are **not** allowed to use any other aid, including the internet.
     3. Use 3 iterations for position.
 3. Draw the boxes and ground
     1. Use `assets/ground.png` for the ground, and `assets/box.png` for the boxes
+
+---
+
+Run 
+
+```bash
+$ cmake -S . -B build
+```
+
+To compile and run the project:
+
+```bash
+$ cmake --build build && ./build/main
+```
