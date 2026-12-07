@@ -9,7 +9,17 @@ float const SCREEN_HEIGHT = 1080.f;
 // Creates the ground
 void createGround(b2World &world, float x, float y)
 {
-    // This function is incomplete
+    b2BodyDef bodyDef;
+    bodyDef.position = b2Vec2(x/30.f, x/30.f);
+    bodyDef.type = b2_staticBody;
+    b2Body* Body = world.CreateBody(&bodyDef);
+    
+    b2PolygonShape shape;
+    shape.SetAsBox((800.f/2)/SCALE, (16.f/2)/SCALE); // Creates a box shape. Divide your desired width and height by 2.
+    b2FixtureDef fixtureDef;
+    fixtureDef.density = 0.f;  // Sets the density of the body
+    fixtureDef.shape = &shape; // Sets the shape
+    Body->CreateFixture(&fixtureDef); // Apply the fixture definition
 }
 
 void drawBox(sf::RenderWindow &window, b2Body *body, sf::Texture &boxTexture)
@@ -45,12 +55,6 @@ void drawGround(sf::RenderWindow &window, b2Body *body, sf::Texture &groundTextu
         body->GetAngle() * 180.f / b2_pi);
 
     window.draw(sprite);
-}
-
-// Spawns a box at x and y
-void createBox(b2World &world, int x, int y)
-{
-    // This function is incomplete
 }
 
 int main()
