@@ -2,9 +2,9 @@
 
 Below is a list of tasks to help you get familiar with Box2D. You may complete these tasks in any order. The goal is to be able to perform similar tasks in the next session independently. 
 
-You are not allowed to change branches in the repository.
+You are **not** allowed to change branches in the repository.
 
-You are not allowed to use any other aid, including the internet.
+You are **not** allowed to use any other aid, including the internet.
 
 
 1. Create a box on a left mouse click
