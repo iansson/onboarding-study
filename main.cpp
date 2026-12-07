@@ -15,11 +15,11 @@ void createGround(b2World &world, float x, float y)
     b2Body* Body = world.CreateBody(&bodyDef);
     
     b2PolygonShape shape;
-    shape.SetAsBox((800.f/2)/SCALE, (16.f/2)/SCALE); // Creates a box shape. Divide your desired width and height by 2.
+    shape.SetAsBox((800.f/2)/SCALE, (16.f/2)/SCALE);
     b2FixtureDef fixtureDef;
-    fixtureDef.density = 0.f;  // Sets the density of the body
-    fixtureDef.shape = &shape; // Sets the shape
-    Body->CreateFixture(&fixtureDef); // Apply the fixture definition
+    fixtureDef.density = 0.f; 
+    fixtureDef.shape = &shape;
+    Body->CreateFixture(&fixtureDef); 
 }
 
 void drawBox(sf::RenderWindow &window, b2Body *body, sf::Texture &boxTexture)
