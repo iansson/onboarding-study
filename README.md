@@ -23,6 +23,7 @@ You have 30 minutes to work on this. If you can't progress further, either becau
    2. Implement the function `createCircle`.
       - Function definition: `void createCircle(b2World &world, int x, int y)`
    3. The circle dimensions should be 64x64 pixels.
+   4. Density should be 1 and friction should be 0.7.
 
 3. Draw the ground, the boxes, and the circles.
    1. Use `assets/ground.png` for the ground.
@@ -33,3 +34,11 @@ You have 30 minutes to work on this. If you can't progress further, either becau
    1. Use a timestep of 1/60 of a second.
    2. Use 8 iterations for velocity.
    3. Use 3 iterations for position.
+
+---
+
+To build and run the project: 
+
+```bash
+cmake --build build & ./build/main
+```
