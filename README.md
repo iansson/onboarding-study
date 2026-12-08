@@ -1,11 +1,14 @@
 # Tasks
 
-Below is a list of tasks to help you get familiar with Box2D. You may complete these tasks in any order. The goal is to be able to perform similar tasks in the next session independently. 
+You may complete these tasks in any order. 
 
-You are **not** allowed to interact with git in any way.
+If you can't complete a task or if it takes too long, skip to the next one. 
 
-You are **not** allowed to use any aid at all. 
+You are not allowed to interact with git in any way.
 
+You are not allowed to use any aid at all. 
+
+You have 30 minutes to work on this. If you can't progress further, either because you can't complete a task, or if you have completed all the tasks, you may end this section early. 
 
 1. Create a box on a left mouse click.
    1. Implement the function `createBox`.
