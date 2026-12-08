@@ -2,7 +2,7 @@
 
 You may complete these tasks in any order. 
 
-If you can't complete a task or if it takes too long, skip to the next one. 
+If a task is too difficult, skip to the next one. 
 
 You are not allowed to interact with git in any way.
 
