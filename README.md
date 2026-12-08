@@ -4,6 +4,8 @@ You may complete these tasks in any order.
 
 If a task is too difficult, skip to the next one. 
 
+Partially correct solutions are considered.
+
 You are not allowed to interact with git in any way.
 
 You are not allowed to use any aid at all. 
