@@ -8,7 +8,7 @@ You are not allowed to interact with git in any way.
 
 You are not allowed to use any aid at all. 
 
-You have 30 minutes to work on this. If you can't progress further, either because you can't complete a task, or if you have completed all the tasks, you may end this section early. 
+You have 30 minutes to work on this. If you can't progress further, either because task is too difficult, or if you have completed all the tasks, you may end this section early. 
 
 1. Create a box on a left mouse click.
    1. Implement the function `createBox`.
